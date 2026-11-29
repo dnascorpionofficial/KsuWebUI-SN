@@ -13,6 +13,9 @@
 
 [English](../README.md) | [简体中文](README_cn.md) | [Français](README_fr.md) | [日本語](README_ja.md) | العربية | [Polski](README_pl.md) | [Português (Brasil)](README_pt-BR.md)
 
+> [!IMPORTANT]
+> **استخدم [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN) بدلًا من هذا المشروع، فهو الأحدث والأفضل.** وهو مدير وحدات متكامل لـ Magisk وKernelSU وAPatch مع مضيف WebUI هذا مدمجًا فيه، بالإضافة إلى قائمة وحدات ومتجر مدمج لتثبيت الوحدات وتحديثها وسجل تثبيت مباشر.
+
 تطبيق مستقل لتشغيل واجهة [KernelSU WebUI](https://kernelsu.org/guide/module-webui.html)
 
 متوافق مع Magisk و KernelSU و APatch

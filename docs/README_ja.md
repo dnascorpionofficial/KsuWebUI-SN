@@ -13,6 +13,9 @@
 
 [English](../README.md) | [简体中文](README_cn.md) | [Français](README_fr.md) | 日本語 | [العربية](README_ar.md) | [Polski](README_pl.md) | [Português (Brasil)](README_pt-BR.md)
 
+> [!IMPORTANT]
+> **代わりに [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN) をご利用ください。より新しく、より優れたプロジェクトです。** Magisk、KernelSU、APatch に対応した総合モジュールマネージャーで、この WebUI ホストを内蔵し、さらにモジュール一覧、モジュールのインストールと更新ができる内蔵ストア、リアルタイムのインストールログを備えています。
+
 [KernelSU WebUI](https://kernelsu.org/guide/module-webui.html) アプリのスタンドアロン実装
 
 Magisk、KernelSU、APatch に対応しています

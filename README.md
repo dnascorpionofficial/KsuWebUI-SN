@@ -13,6 +13,9 @@ Special thanks to both contributors for their work, which served as the foundati
 
 English | [简体中文](docs/README_cn.md) | [Français](docs/README_fr.md) | [日本語](docs/README_ja.md) | [العربية](docs/README_ar.md) | [Polski](docs/README_pl.md) | [Português (Brasil)](docs/README_pt-BR.md)
 
+> [!IMPORTANT]
+> **Use [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN) instead. It is the newer and better project.** It is a full module manager for Magisk, KernelSU and APatch with this WebUI host built in, plus a module list, an in-app store to install and update modules, and a live install log.
+
 Standalone implementation of the [KernelSU WebUI](https://kernelsu.org/guide/module-webui.html) application
 
 Suitable for Magisk, KernelSU, and APatch

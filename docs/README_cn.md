@@ -13,6 +13,9 @@
 
 [English](../README.md) | 简体中文 | [Français](README_fr.md) | [日本語](README_ja.md) | [العربية](README_ar.md) | [Polski](README_pl.md) | [Português (Brasil)](README_pt-BR.md)
 
+> [!IMPORTANT]
+> **请改用 [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN)，它是更新、更好的项目。** 它是适用于 Magisk、KernelSU 和 APatch 的完整模块管理器，内置此 WebUI 宿主，并提供模块列表、可安装和更新模块的内置商店以及实时安装日志。
+
 [KernelSU WebUI](https://kernelsu.org/guide/module-webui.html) 应用的独立实现版本
 
 适用于 Magisk、KernelSU 和 APatch
