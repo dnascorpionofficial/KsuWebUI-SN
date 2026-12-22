@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **Ten projekt nie jest martwy. Rozwój przeniósł się do [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN), dlatego to repozytorium zostało zarchiwizowane.**
+>
+> **Zamiast tego użyj [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN) — nowszego i lepszego projektu.** To pełny menedżer modułów dla Magisk, KernelSU i APatch z wbudowanym tym hostem WebUI, a do tego lista modułów, wbudowany sklep do instalowania i aktualizowania modułów oraz dziennik instalacji na żywo.
+
+## Forkowanie
+
+Nie trzeba go wskrzeszać ani utrzymywać. Zgłaszaj błędy i pomagaj w STingerLab-SN.
+
 ## Podziękowania
 
 Ten projekt opiera się na oryginalnej pracy 5ec1cff, który stworzył bazowy kod **KsuWebUI Standalone**, z dalszymi ulepszeniami i poprawkami autorstwa KOWX712.
@@ -7,14 +16,11 @@ Szczególne podziękowania dla obu autorów za ich pracę, która stała się fu
 - [5ec1cff — KsuWebUIStandalone](https://github.com/5ec1cff/KsuWebUIStandalone)
 - [KOWX712 — KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone)
 
-> Ten projekt jest rozwijany niezależnie i nie jest już forkiem oryginalnego repozytorium.
+> Ten projekt był rozwijany niezależnie i nie jest forkiem oryginalnego repozytorium.
 
 # KsuWebUI-SN
 
 [English](../README.md) | [简体中文](README_cn.md) | [Français](README_fr.md) | [日本語](README_ja.md) | [العربية](README_ar.md) | Polski | [Português (Brasil)](README_pt-BR.md)
-
-> [!IMPORTANT]
-> **Zamiast tego użyj [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN) — nowszego i lepszego projektu.** To pełny menedżer modułów dla Magisk, KernelSU i APatch z wbudowanym tym hostem WebUI, a do tego lista modułów, wbudowany sklep do instalowania i aktualizowania modułów oraz dziennik instalacji na żywo.
 
 Samodzielna implementacja aplikacji [KernelSU WebUI](https://kernelsu.org/guide/module-webui.html)
 
